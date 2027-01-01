@@ -12,9 +12,5 @@ SDE Intern <b>@InboxKit</b> Â· Semester-Long Intern <b>@FOSSEE, IIT Bombay</b> Â
 </p>
 
 <p align="center">
-<a href="https://arjunsinghdev.github.io/fledgeboard/"><img src="./fledgeboard-logo.svg" alt="Fledgeboard, a free job search" height="40"></a>
-</p>
-
-<p align="center">
 <img src="https://skillicons.dev/icons?i=go,js,python,nodejs,react,mongodb,docker,kubernetes&theme=dark" alt="Go, JavaScript, Python, Node.js, React, MongoDB, Docker, Kubernetes">
 </p>
