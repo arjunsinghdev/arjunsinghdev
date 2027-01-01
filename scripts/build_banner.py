@@ -450,8 +450,7 @@ stars = "".join(f'<rect class="star" style="animation-delay:-{num(i*1.3%5)}s" x=
 city = "".join(f"M{x} 300v-{h}h{w}v{h}z" for x, w, h in ((0, 34, 70), (38, 22, 104), (64, 40, 58), (112, 26, 88), (142, 48, 66), (196, 20, 118), (220, 44, 76), (270, 30, 96), (306, 52, 60),
        (364, 24, 110), (392, 46, 72), (444, 22, 92), (472, 50, 62), (528, 28, 114), (560, 44, 80), (610, 24, 98), (640, 50, 64), (696, 26, 120), (728, 44, 74), (778, 30, 102), (814, 48, 68), (866, 34, 90)))
 
-base_css = """.name{font:700 54px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#e8ecea;letter-spacing:-1.5px}
-.hud{font:400 12px 'Cascadia Code',Consolas,Menlo,monospace;fill:#8a9693}
+base_css = """.hud{font:400 12px 'Cascadia Code',Consolas,Menlo,monospace;fill:#8a9693}
 .wave,.glow{fill:none;stroke:#5cffb1;stroke-linejoin:round;stroke-dasharray:1400;animation:draw 2.4s ease-out both}
 .wave{stroke-width:3}.glow{stroke-width:11;stroke-opacity:.16}
 .star{opacity:.25;animation:star 5s ease-in-out infinite}
@@ -482,7 +481,7 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
 <path fill="#0b1311" d="{city}"/>
 <path fill="#07090a" d="{wave} 908 340 -4 340z"/><path fill="url(#under)" d="{wave} 908 340 -4 340z"/>
 <path class="glow" pathLength="1400" d="{wave}"/><path class="wave" pathLength="1400" d="{wave}"/>
-<text class="name" x="40" y="72">Arjun Singh</text>
+<g shape-rendering="crispEdges">{text("ARJUN SINGH", 40, 41, "#0f5c3e", 5)}{text("ARJUN SINGH", 40, 36, "#e8ecea", 5)}</g>
 {caps}
 <g shape-rendering="crispEdges">
 {desk}
