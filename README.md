@@ -11,8 +11,10 @@ SDE Intern <b>@InboxKit</b> · Semester-Long Intern <b>@FOSSEE, IIT Bombay</b> �
 <a href="https://arjunsinghdev.github.io/resume.pdf"><img src="https://img.shields.io/badge/resume-07090a?style=for-the-badge&logo=readdotcv&logoColor=5cffb1" alt="Resume"></a>
 </p>
 
+<a href="https://arjunsinghdev.github.io/fledgeboard/"><img src="./fledgeboard-card.svg" alt="Fledgeboard: jobs straight from the company, nothing in between. Over 300,000 open roles at 15,000 companies." width="100%"></a>
+
 <p align="center">
-<b><a href="https://arjunsinghdev.github.io/fledgeboard/">Fledgeboard</a></b>: jobs straight from company careers pages, with salary and visa details. Free, updated daily.
+<a href="https://arjunsinghdev.github.io/fledgeboard/"><b>Open the site</b></a> · <a href="https://github.com/arjunsinghdev/fledgeboard"><b>Read the code</b></a> · Go, open source, updated twice a day
 </p>
 
 <p align="center">
