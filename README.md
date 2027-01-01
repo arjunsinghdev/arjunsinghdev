@@ -11,11 +11,10 @@ SDE Intern <b>@InboxKit</b> · Semester-Long Intern <b>@FOSSEE, IIT Bombay</b> �
 <a href="https://arjunsinghdev.github.io/resume.pdf"><img src="https://img.shields.io/badge/resume-07090a?style=for-the-badge&logo=readdotcv&logoColor=5cffb1" alt="Resume"></a>
 </p>
 
-|  | Building |
-|---|---|
-| 🔎 **[Fledgeboard](https://arjunsinghdev.github.io/fledgeboard/)** | Every job, straight from the company's careers page: salary, visa sponsorship, remote, startups. Free, open source, updated daily. |
-| 🛰️ **[Stackwatch](https://github.com/arjunsinghdev/stackwatch)** | Buying signals for sales teams from companies' job posts. Go, Docker, Kubernetes. |
+<p align="center">
+<b><a href="https://arjunsinghdev.github.io/fledgeboard/">Fledgeboard</a></b>: jobs straight from company careers pages, with salary and visa details. Free, updated daily.
+</p>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=go,js,python,nodejs,react,nextjs,mongodb,redis,docker,kubernetes,githubactions,linux&theme=dark" alt="Go, JavaScript, Python, Java, Node.js, React, Next.js, MongoDB, Redis, Docker, Kubernetes, GitHub Actions, Linux">
+<img src="https://skillicons.dev/icons?i=go,js,python,nodejs,react,mongodb,docker,kubernetes&theme=dark" alt="Go, JavaScript, Python, Node.js, React, MongoDB, Docker, Kubernetes">
 </p>
