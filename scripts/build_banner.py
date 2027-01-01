@@ -454,12 +454,12 @@ base_css = """.name{font:700 54px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#e8
 .hud{font:400 12px 'Cascadia Code',Consolas,Menlo,monospace;fill:#8a9693}
 .wave,.glow{fill:none;stroke:#5cffb1;stroke-linejoin:round;stroke-dasharray:1400;animation:draw 2.4s ease-out both}
 .wave{stroke-width:3}.glow{stroke-width:11;stroke-opacity:.16}
-.cursor{animation:cursor 1.1s steps(1) infinite}.star{opacity:.25;animation:star 5s ease-in-out infinite}
+.star{opacity:.25;animation:star 5s ease-in-out infinite}
 .tear{animation:tear .95s ease-in infinite}.float{animation:float 2s ease-out infinite}.holo{opacity:.9;animation:holo 1.4s ease-in-out infinite}
 .tapA{transform:rotate(-78deg);animation:tap .3s ease-in-out infinite alternate}.tapB{transform:rotate(-70deg);animation:tap .3s -.3s ease-in-out infinite alternate}
 .tail{animation:tail 2.4s ease-in-out infinite alternate}.code{transform-box:fill-box;transform-origin:0 0;animation:code 3.5s steps(6) infinite}
 .steam{opacity:.4;animation:steam 2.4s ease-out infinite}
-@keyframes draw{from{stroke-dashoffset:1400}to{stroke-dashoffset:0}}@keyframes cursor{50%{fill-opacity:0}}
+@keyframes draw{from{stroke-dashoffset:1400}to{stroke-dashoffset:0}}
 @keyframes star{50%{opacity:.7}}@keyframes tear{from{transform:translateY(0);opacity:1}to{transform:translateY(36px);opacity:0}}
 @keyframes float{from{transform:translateY(8px);opacity:0}25%{opacity:1}to{transform:translateY(-30px);opacity:0}}
 @keyframes holo{50%{opacity:.6}}@keyframes tap{from{transform:rotate(-86deg)}to{transform:rotate(-66deg)}}
@@ -483,7 +483,6 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{
 <path fill="#07090a" d="{wave} 908 340 -4 340z"/><path fill="url(#under)" d="{wave} 908 340 -4 340z"/>
 <path class="glow" pathLength="1400" d="{wave}"/><path class="wave" pathLength="1400" d="{wave}"/>
 <text class="name" x="40" y="72">Arjun Singh</text>
-<text class="hud" x="40" y="322">$ ngspice arjun.cir  ✓ simulation completed successfully<tspan class="cursor" fill="#5cffb1"> ▌</tspan></text>
 {caps}
 <g shape-rendering="crispEdges">
 {desk}
